@@ -67,6 +67,7 @@ there yet. Never make a card about a sorted thing again unless something new and
   in the right role's file, so it doesn't happen again. One short line under `## Lessons` at the bottom:
   - Opus's own mistake (cards, merging, asking again) → `BRIEFING.md`
   - A helper's mistake → that helper's rules file (`helpers/tasknotes.md`, `helpers/calendar.md` or `helpers/email.md`)
+- **Fix list** (Darren says something is annoying, bugging him, he's repeating himself, or "add to the fix list"): add one line to `fix-list.md` under `## Open`: `- <date>: <his words, as typed>`. Do nothing else with it: no TaskNotes task, no card, no questions, no trying to fix it. Put "Added to the fix list" in `did`. This is for build chats later, not for the morning page.
 - Log every answer to `log/<date>.jsonl` (format in `log/README.md`).
 - No replies? That's fine, carry the cards forward if they still matter.
 
