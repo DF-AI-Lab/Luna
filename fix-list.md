@@ -13,6 +13,11 @@ Luna adds lines here when he says something is annoying. We fix them together in
 - 2026-11-28: Taking my example as the whole spec (parcel question) (see log/chats/2026-11-28.md)
 - 2026-11-28: Building heavy forms when I said simple. ADHD: too much (see log/chats/2026-11-28.md)
 - 2026-11-28: Guessing an unclear layout instead of checking in one line (see log/chats/2026-11-28.md)
+- 2026-11-29: Changing my order / asking to drop things I didn't mention (see log/chats/2026-11-29.md)
+- 2026-11-29: Branch test link showed an old version; use pinned links (see log/chats/2026-11-29.md)
+- 2026-11-29: Buttons that move so my second tap misses (see log/chats/2026-11-29.md)
+- 2026-11-29: Buttons hidden until something happens; missing button ignored before merge (see log/chats/2026-11-29.md)
+- 2026-11-29: Keeping a suggestion after I said no (see log/chats/2026-11-29.md)
 
 ## Fixed
 - 2026-11-28: Reminders/alarms kept getting "we can't do alarms" and "where shall I put it". Now always a red ⏰ calendar alert (Lesson in BRIEFING.md).
