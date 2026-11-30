@@ -18,6 +18,8 @@ Luna adds lines here when he says something is annoying. We fix them together in
 - 2026-11-29: Buttons that move so my second tap misses (see log/chats/2026-11-29.md)
 - 2026-11-29: Buttons hidden until something happens; missing button ignored before merge (see log/chats/2026-11-29.md)
 - 2026-11-29: Keeping a suggestion after I said no (see log/chats/2026-11-29.md)
+- 2026-11-30: I said "not now" but still got questions and a demo offer (see log/chats/2026-11-30.md)
+- 2026-11-30: maths-missions ideas.md is only on a side branch, may be lost next chat (see log/chats/2026-11-30.md)
 
 ## Fixed
 - 2026-11-28: Reminders/alarms kept getting "we can't do alarms" and "where shall I put it". Now always a red ⏰ calendar alert (Lesson in BRIEFING.md).
