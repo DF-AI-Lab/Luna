@@ -27,6 +27,11 @@ Luna adds lines here when he says something is annoying. We fix them together in
 - 2026-12-03: Offered to change a GitHub setting, then couldn't (see log/chats/2026-12-03.md)
 - 2026-12-03: Answer to my repeat question buried at the bottom ("only saves locally?" x4) (see log/chats/2026-12-03.md)
 - 2026-12-03: 23% context question asked 3 times, different guess each time (see log/chats/2026-12-03.md)
+- 2026-12-05: Said it works, but text was invisible in my dark mode (see log/chats/2026-12-05.md)
+- 2026-12-05: New features with no example data, so I can't see them working (see log/chats/2026-12-05.md)
+- 2026-12-05: Forgetting one of my asks from earlier in the chat (mix of statuses) (see log/chats/2026-12-05.md)
+- 2026-12-05: "Push to main?" at the end of nearly every reply; said yes ~7 times (see log/chats/2026-12-05.md)
+- 2026-12-05: work-tools IDEAS.md only on a side branch (push to main was blocked) (see log/chats/2026-12-05.md)
 
 ## Fixed
 - 2026-11-28: Reminders/alarms kept getting "we can't do alarms" and "where shall I put it". Now always a red ⏰ calendar alert (Lesson in BRIEFING.md).
