@@ -32,6 +32,7 @@ Luna adds lines here when he says something is annoying. We fix them together in
 - 2026-12-05: Forgetting one of my asks from earlier in the chat (mix of statuses) (see log/chats/2026-12-05.md)
 - 2026-12-05: "Push to main?" at the end of nearly every reply; said yes ~7 times (see log/chats/2026-12-05.md)
 - 2026-12-05: work-tools IDEAS.md only on a side branch (push to main was blocked) (see log/chats/2026-12-05.md)
+- 2026-12-06: Fixed a bug in demo when I was using live; had to say "this is on live" (see log/chats/2026-12-06.md)
 
 ## Fixed
 - 2026-11-28: Reminders/alarms kept getting "we can't do alarms" and "where shall I put it". Now always a red ⏰ calendar alert (Lesson in BRIEFING.md).
