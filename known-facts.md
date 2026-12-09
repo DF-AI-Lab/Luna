@@ -41,3 +41,4 @@ Luna skips these unless they change. Remove a line once it's fully done and in t
 - Cut the hedge: DONE 18 Nov (ticked off on the page)
 - PythonAnywhere 1 Dec reminder: DONE 19 Nov (marked ✅ on the page)
 - JRHT WC works finished card: skipped twice, works are done. Don't show again.
+- Pharmacy parcel at New Earswick Post Office: DONE 8 Dec (marked done on the page)
