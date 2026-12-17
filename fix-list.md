@@ -34,6 +34,9 @@ Luna adds lines here when he says something is annoying. We fix them together in
 - 2026-12-05: work-tools IDEAS.md only on a side branch (push to main was blocked) (see log/chats/2026-12-05.md)
 - 2026-12-06: Fixed a bug in demo when I was using live; had to say "this is on live" (see log/chats/2026-12-06.md)
 - 2026-12-07: Asked for the link, got the side-panel artifact link, not the full page (see log/chats/2026-12-07.md)
+- 2026-12-17: "Straight to live unless I say otherwise" — said again after 4 "put it live?" questions; rule not saved, will need repeating (see log/chats/2026-12-17.md)
+- 2026-12-17: "Shall I…?" after I'd already said what I wanted (see log/chats/2026-12-17.md)
+- 2026-12-17: Answered the literal question, not my real worry (see log/chats/2026-12-17.md)
 
 ## Fixed
 - 2026-11-28: Reminders/alarms kept getting "we can't do alarms" and "where shall I put it". Now always a red ⏰ calendar alert (Lesson in BRIEFING.md).
