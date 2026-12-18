@@ -37,6 +37,9 @@ Luna adds lines here when he says something is annoying. We fix them together in
 - 2026-12-17: "Straight to live unless I say otherwise" — said again after 4 "put it live?" questions; rule not saved, will need repeating (see log/chats/2026-12-17.md)
 - 2026-12-17: "Shall I…?" after I'd already said what I wanted (see log/chats/2026-12-17.md)
 - 2026-12-17: Answered the literal question, not my real worry (see log/chats/2026-12-17.md)
+- 2026-12-18: Said "pushed" all day but the live artifact I use was never updated; couldn't see any work (see log/chats/2026-12-18.md)
+- 2026-12-18: Asked "put it live?" again a day after "straight to live unless I say otherwise" (see log/chats/2026-12-18.md)
+- 2026-12-18: Next-feature yes/no button on every reply; led to a misclick (see log/chats/2026-12-18.md)
 
 ## Fixed
 - 2026-11-28: Reminders/alarms kept getting "we can't do alarms" and "where shall I put it". Now always a red ⏰ calendar alert (Lesson in BRIEFING.md).
