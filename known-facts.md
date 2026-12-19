@@ -42,3 +42,5 @@ Luna skips these unless they change. Remove a line once it's fully done and in t
 - PythonAnywhere 1 Dec reminder: DONE 19 Nov (marked ✅ on the page)
 - JRHT WC works finished card: skipped twice, works are done. Don't show again.
 - Pharmacy parcel at New Earswick Post Office: DONE 8 Dec (marked done on the page)
+- YouTube Music background-play fix: DONE 18 Dec (marked done on the page)
+- Zopa £5.72 payment (10 Dec): checked, DONE 18 Dec (marked done on the page)
