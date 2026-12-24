@@ -44,3 +44,4 @@ Luna skips these unless they change. Remove a line once it's fully done and in t
 - Pharmacy parcel at New Earswick Post Office: DONE 8 Dec (marked done on the page)
 - YouTube Music background-play fix: DONE 18 Dec (marked done on the page)
 - Zopa £5.72 payment (10 Dec): checked, DONE 18 Dec (marked done on the page)
+- CBT with Holly (NHS Talking Therapies): Darren cancelled 23 Dec, rebooked Wed 6 Jan 1:30pm (Teams). Holly also sent a weekly invite "DF 1147024" (shows 30 Dec too; not confirmed)
