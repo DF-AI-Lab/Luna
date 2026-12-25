@@ -45,3 +45,4 @@ Luna skips these unless they change. Remove a line once it's fully done and in t
 - YouTube Music background-play fix: DONE 18 Dec (marked done on the page)
 - Zopa £5.72 payment (10 Dec): checked, DONE 18 Dec (marked done on the page)
 - CBT with Holly (NHS Talking Therapies): Darren cancelled 23 Dec, rebooked Wed 6 Jan 1:30pm (Teams). Holly also sent a weekly invite "DF 1147024" (shows 30 Dec too; not confirmed)
+- Shirley Gennery (NHS Employment support) sent a Teams invite 24 Dec for Wed 30 Dec 9:30am. Not yet accepted in Calendar
